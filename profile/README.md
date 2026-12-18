@@ -4,7 +4,7 @@
 
 Czerny Systems is a software company based in Derry, New Hampshire, founded by **Jerathel Czerny**, a full-stack software engineer with 7+ years of experience. We build software that makes life easier — not more complicated.
 
-🌐 [czernysystems.com](https://www.czernysystems.com) · ✉️ czernysystems@gmail.com · 📍 Derry, New Hampshire
+🌐 [https://www.czernysystems.com](https://www.czernysystems.com) · ✉️ czernysystems@gmail.com · 📍 Derry, New Hampshire
 
 ---
 
@@ -134,7 +134,7 @@ We choose boring, proven technology and use it well:
 
 ## Contact
 
-- 🌐 Website: [czernysystems.com](https://www.czernysystems.com)
+- 🌐 Website: [https://www.czernysystems.com](https://www.czernysystems.com)
 - ✉️ Email: czernysystems@gmail.com
 - 📍 Derry, New Hampshire
 
